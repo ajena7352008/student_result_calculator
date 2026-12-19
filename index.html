@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Result Calculator</h1>
+        <p>Enter student details and subject marks</p>
+
+        <form id="studentForm">
+
+            <label>Student Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label>Age</label>
+            <input type="number" id="age" placeholder="Enter your age" min="1" required>
+
+            <h3>Subject Marks (Out of 100)</h3>
+
+            <label>JavaScript</label>
+            <input type="number" class="marks" placeholder="Enter marks" min="0" max="100" required>
+
+            <label>HTML</label>
+            <input type="number" class="marks" placeholder="Enter marks" min="0" max="100" required>
+
+            <label>CSS</label>
+            <input type="number" class="marks" placeholder="Enter marks" min="0" max="100" required>
+
+            <label>Database</label>
+            <input type="number" class="marks" placeholder="Enter marks" min="0" max="100" required>
+
+            <label>Computer Fundamentals</label>
+            <input type="number" class="marks" placeholder="Enter marks" min="0" max="100" required>
+
+            <button type="submit">Calculate Result</button>
+            <button type="reset" class="reset">Reset</button>
+
+        </form>
+
+        <div id="result" class="result"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
